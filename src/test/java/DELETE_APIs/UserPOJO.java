@@ -1,0 +1,35 @@
+package DELETE_APIs;
+
+import com.fasterxml.jackson.annotation.JsonInclude;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@JsonInclude(JsonInclude.Include.NON_NULL)
+@Builder
+public class UserPOJO
+{
+
+	private Integer id;      //here you can use int or Integer . best way to use Integer
+	private String name;
+	private String email;
+	private String gender;
+	private String status;
+	
+	public UserPOJO(String name, String email, String gender, String status) 
+	{
+		
+		this.name = name;
+		this.email = email;
+		this.gender = gender;
+		this.status = status;
+	}
+	
+	
+	
+}
